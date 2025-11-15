@@ -1,0 +1,33 @@
+# Python virtual environment
+/S1venv/
+venv/
+.venv/
+
+# Byte-code/object files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE / Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS-specific
+.DS_Store
+
+# Notebooks
+.ipynb_checkpoints
